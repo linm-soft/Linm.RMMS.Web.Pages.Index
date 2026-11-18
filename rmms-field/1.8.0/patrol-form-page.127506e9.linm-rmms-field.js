@@ -356,6 +356,8 @@ function formatDate(iso) {
   }
 }
 var CREATE_SLUGS = new Set(['new', 'tao-moi']);
+var RESERVED_SLUGS = new Set(['bc-th', 'cham-cong', 'phien-tuan']);
+var PATROL_LIST_PATH = '/td-tk/phien-tuan';
 var PatrolFormPage = function PatrolFormPage() {
   var _form$userDisplayName;
   var _useParams = (0,dist/* useParams */.g)(),
@@ -455,11 +457,11 @@ var PatrolFormPage = function PatrolFormPage() {
               return _context.abrupt("return");
             case 2:
               sourceId = mode === 'copy' ? copyFrom !== null && copyFrom !== void 0 ? copyFrom : id : id;
-              if (sourceId) {
+              if (!(!sourceId || RESERVED_SLUGS.has(sourceId))) {
                 _context.next = 3;
                 break;
               }
-              navigate('/td-tk');
+              if (!sourceId) navigate(PATROL_LIST_PATH);
               return _context.abrupt("return");
             case 3:
               _context.next = 4;
@@ -482,7 +484,7 @@ var PatrolFormPage = function PatrolFormPage() {
             case 6:
               _context.prev = 6;
               _t = _context["catch"](1);
-              if (!cancelled) navigate('/td-tk');
+              if (!cancelled) navigate(PATROL_LIST_PATH);
             case 7:
               _context.prev = 7;
               if (!cancelled) setLoading(false);
@@ -529,7 +531,7 @@ var PatrolFormPage = function PatrolFormPage() {
       var ok = window.confirm('Bạn có thay đổi chưa lưu. Thoát mà không lưu?');
       if (!ok) return;
     }
-    navigate('/td-tk');
+    navigate(PATROL_LIST_PATH);
   };
   var validate = function validate(snapshot) {
     var bad = new Set();
@@ -610,7 +612,7 @@ var PatrolFormPage = function PatrolFormPage() {
             return patrolService/* patrolService */.W.create(payload);
           case 8:
             setDirty(false);
-            navigate('/td-tk');
+            navigate(PATROL_LIST_PATH);
           case 9:
             _context2.prev = 9;
             setSaving(false);
@@ -1587,4 +1589,4 @@ ___CSS_LOADER_EXPORT___.locals = {
 /***/ }
 
 }]);
-//# sourceMappingURL=patrol-form-page.aec9ee78.linm-rmms-field.js.map
+//# sourceMappingURL=patrol-form-page.127506e9.linm-rmms-field.js.map

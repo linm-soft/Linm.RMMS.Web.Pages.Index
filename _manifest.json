@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-04T18:19:42.037Z",
+  "timestamp": "2026-11-18T11:40:00.784Z",
   "publicUrl": "",
   "env": {},
   "microfrontends": {
@@ -14,13 +14,14 @@
       ]
     },
     "@linm/rmms-field": {
-      "url": "/rmms-field/1.6.0/linm-rmms-field.29fb72e9.js",
-      "filename": "linm-rmms-field.29fb72e9.js",
-      "version": "1.6.0",
-      "timebuild": "2026-11-04T18:19:42.038Z",
+      "url": "/rmms-field/1.8.0/linm-rmms-field.1ce3904e.js",
+      "filename": "linm-rmms-field.1ce3904e.js",
+      "version": "1.8.0",
+      "timebuild": "2026-11-18T11:40:00.788Z",
       "env": {},
       "routes": [
         "td-tk",
+        "td-tk/phien-tuan",
         "td-tk/bc-th",
         "td-tk/cham-cong",
         "su-co",

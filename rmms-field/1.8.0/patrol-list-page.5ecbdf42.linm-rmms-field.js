@@ -628,7 +628,7 @@ var PatrolListPage = function PatrolListPage() {
       testIdPrefix: TEST_ID,
       pageId: PAGE_ID,
       header: {
-        title: 'Tuần đường / tuần kiểm',
+        title: 'Phiên tuần',
         titleIconClass: 'fas fa-route',
         pageId: PAGE_ID
       },
@@ -1504,4 +1504,4 @@ ___CSS_LOADER_EXPORT___.locals = {
 /***/ }
 
 }]);
-//# sourceMappingURL=patrol-list-page.a446a30e.linm-rmms-field.js.map
+//# sourceMappingURL=patrol-list-page.5ecbdf42.linm-rmms-field.js.map

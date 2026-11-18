@@ -36613,7 +36613,7 @@ function dockerBffUrl() {
 /** Incident catalog — local fallback seed (demo parity · ≠ citizen portal). */
 
 var STORAGE_KEY = 'rmms-mfe:incident:rows:v1';
-var INCIDENT_STATUSES = ['new', 'in_progress', 'closed'];
+var INCIDENT_STATUSES = ['new', 'in_progress', 'completed', 'closed'];
 var INCIDENT_TYPES = [{
   value: 'o-ga',
   label: 'Ổ gà'
@@ -36679,6 +36679,7 @@ var INCIDENT_REPORT_STATUSES = [{
 var STATUS_LABELS = {
   new: 'Mới',
   in_progress: 'Đang XL',
+  completed: 'Hoàn thành',
   closed: 'Đã đóng'
 };
 var SEVERITY_LABELS = {
@@ -37349,8 +37350,8 @@ var DEV_MODULES = [{
   color: '#52c41a',
   iconClass: 'fas fa-route',
   routes: [{
-    label: 'Phiên tuần tra',
-    url: '/td-tk',
+    label: 'Phiên tuần',
+    url: '/td-tk/phien-tuan',
     badge: 'GET'
   }, {
     label: 'Báo cáo tổng hợp',
@@ -37421,8 +37422,8 @@ var DEV_MODULES = [{
     url: '/rmms-task-integrate',
     badge: 'MANAGE'
   }, {
-    label: 'Patrol detail',
-    url: '/td-tk',
+    label: 'Phiên tuần',
+    url: '/td-tk/phien-tuan',
     badge: 'GET'
   }, {
     label: 'Incident list',
@@ -67948,7 +67949,7 @@ var batch = (/* unused pure expression or super */ null && (defaultNoopBatch));
 /******/ 		// This function allow to reference async chunks
 /******/ 		__webpack_require__.u = (chunkId) => {
 /******/ 			// return url for filenames based on template
-/******/ 			return "" + ({"3":"notification-form-page","36":"nghiem-thu-list-page","78":"rmms-task-integrate-verify","199":"maintenance-list-page","314":"incident-list-page","372":"incident-form-page","397":"bc-th-page","508":"dev","534":"nghiem-thu-form-page","576":"patrol-form-page","693":"attendance-list-page","710":"patrol-list-page","889":"maintenance-form-page","961":"notification-list-page"}[chunkId] || chunkId) + "." + {"3":"0f4481a6","36":"f8957222","74":"5749f344","78":"c3fea34b","199":"6f719314","314":"451af499","372":"6cd39868","397":"5a16ccac","508":"14a81dc5","534":"97e0c786","576":"aec9ee78","693":"0a1568c3","710":"a446a30e","889":"90004acb","917":"d4cb6c79","961":"53c7788c","976":"a20ee158"}[chunkId] + ".linm-rmms-field.js";
+/******/ 			return "" + ({"3":"notification-form-page","36":"nghiem-thu-list-page","78":"rmms-task-integrate-verify","199":"maintenance-list-page","314":"incident-list-page","372":"incident-form-page","397":"bc-th-page","508":"dev","534":"nghiem-thu-form-page","576":"patrol-form-page","693":"attendance-list-page","710":"patrol-list-page","889":"maintenance-form-page","961":"notification-list-page"}[chunkId] || chunkId) + "." + {"3":"0f4481a6","36":"f8957222","74":"5749f344","78":"c3fea34b","199":"6f719314","314":"451af499","372":"6cd39868","397":"5a16ccac","508":"14a81dc5","534":"97e0c786","576":"127506e9","693":"0a1568c3","710":"5ecbdf42","889":"90004acb","917":"d4cb6c79","961":"53c7788c","976":"a20ee158"}[chunkId] + ".linm-rmms-field.js";
 /******/ 		};
 /******/ 	})();
 /******/ 	
@@ -69647,6 +69648,16 @@ var NghiemThuListPage = /*#__PURE__*/external_react_["default"].lazy(function ()
 var NghiemThuFormPage = /*#__PURE__*/external_react_["default"].lazy(function () {
   return Promise.all(/* import() | nghiem-thu-form-page */[__webpack_require__.e(976), __webpack_require__.e(917), __webpack_require__.e(534)]).then(__webpack_require__.bind(__webpack_require__, 2516));
 });
+
+/** Root `/td-tk` stays mounted; the list lives at `/td-tk/phien-tuan`. */
+var TdTkRootRedirect = function TdTkRootRedirect() {
+  var _useLocation = (0,react_router_dist/* useLocation */.zy)(),
+    search = _useLocation.search;
+  return /*#__PURE__*/(0,jsx_runtime.jsx)(react_router_dist/* Navigate */.C5, {
+    to: "/td-tk/phien-tuan".concat(search),
+    replace: true
+  });
+};
 var initialPath = typeof window !== 'undefined' ? window.location.pathname + window.location.search : '/';
 var AppShell = function AppShell() {
   return /*#__PURE__*/(0,jsx_runtime.jsxs)(StandaloneShell, {
@@ -69690,6 +69701,9 @@ var Root = function Root() {
               })
             }), /*#__PURE__*/(0,jsx_runtime.jsx)(react_router_dist/* Route */.qh, {
               path: "td-tk",
+              element: /*#__PURE__*/(0,jsx_runtime.jsx)(TdTkRootRedirect, {})
+            }), /*#__PURE__*/(0,jsx_runtime.jsx)(react_router_dist/* Route */.qh, {
+              path: "td-tk/phien-tuan",
               element: /*#__PURE__*/(0,jsx_runtime.jsx)(PatrolListPage, {})
             }), /*#__PURE__*/(0,jsx_runtime.jsx)(react_router_dist/* Route */.qh, {
               path: "td-tk/cham-cong",
@@ -69864,4 +69878,4 @@ var bootstrap = lifecycles.bootstrap,
 		}
 	};
 });
-//# sourceMappingURL=linm-rmms-field.60402434.js.map
+//# sourceMappingURL=linm-rmms-field.1ce3904e.js.map
