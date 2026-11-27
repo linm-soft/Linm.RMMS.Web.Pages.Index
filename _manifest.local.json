@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-18T11:40:00.784Z",
+  "timestamp": "2026-11-27T18:19:00.220Z",
   "publicUrl": "",
   "env": {},
   "microfrontends": {
     "@linm/rmms-gis": {
-      "url": "/rmms-gis/1.6.0/linm-rmms-gis.61ac7e6e.js",
-      "filename": "linm-rmms-gis.61ac7e6e.js",
-      "version": "1.6.0",
-      "timebuild": "2026-09-02T16:13:48.411Z",
+      "url": "/rmms-gis/1.36.0/linm-rmms-gis.9a6869b8.js",
+      "filename": "linm-rmms-gis.9a6869b8.js",
+      "version": "1.36.0",
+      "timebuild": "2026-11-27T18:19:00.222Z",
       "env": {},
       "routes": [
         "gis"
@@ -17,7 +17,7 @@
       "url": "/rmms-field/1.8.0/linm-rmms-field.1ce3904e.js",
       "filename": "linm-rmms-field.1ce3904e.js",
       "version": "1.8.0",
-      "timebuild": "2026-11-18T11:40:00.788Z",
+      "timebuild": "2026-11-18T11:40:00.784Z",
       "env": {},
       "routes": [
         "td-tk",
