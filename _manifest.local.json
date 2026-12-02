@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-27T18:19:00.220Z",
+  "timestamp": "2026-12-02T16:39:23.149Z",
   "publicUrl": "",
   "env": {},
   "microfrontends": {
@@ -7,7 +7,7 @@
       "url": "/rmms-gis/1.36.0/linm-rmms-gis.9a6869b8.js",
       "filename": "linm-rmms-gis.9a6869b8.js",
       "version": "1.36.0",
-      "timebuild": "2026-11-27T18:19:00.222Z",
+      "timebuild": "2026-11-27T18:19:00.220Z",
       "env": {},
       "routes": [
         "gis"
@@ -27,6 +27,19 @@
         "su-co",
         "sc-bt",
         "chi-dao"
+      ]
+    },
+    "@linm/rmms-ai-vision": {
+      "url": "/rmms-ai-vision/1.4.0/linm-rmms-ai-vision.177eada5.js",
+      "filename": "linm-rmms-ai-vision.177eada5.js",
+      "version": "1.4.0",
+      "timebuild": "2026-12-02T16:39:23.151Z",
+      "env": {},
+      "routes": [
+        "ai-vision-service",
+        "ai-kd",
+        "ai-its",
+        "its-anpr-overload"
       ]
     }
   }
